@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DFT Mission Control</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 1l6 3.5v7L8 15l-6-3.5v-7z' fill='%23d97757'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="nav" aria-label="Pages"></nav>
+<div id="page">
+  <header><form id="cmd" autocomplete="off"><span aria-hidden="true">&gt;</span>
+    <input id="q" aria-label="Search or command" placeholder="type a material, or / for commands"><kbd>/</kbd><div id="hints" hidden></div></form>
+    <span id="status" role="status"></span><button id="theme" class="quiet" type="button">light</button></header>
+  <main id="main" tabindex="-1"></main>
+</div>
+<div id="tip" hidden></div><div id="toast" role="status" hidden></div>
+<script src="elements.js"></script><script src="view3d.js"></script><script src="app.js"></script>
+</body>
+</html>
